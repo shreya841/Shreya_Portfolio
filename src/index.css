@@ -2,91 +2,99 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
+/* Sober, light Picto-inspired editorial design tokens (all colors in HSL) */
 
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 47.4% 11.2%;
+    --foreground: 215 49% 15%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222.2 47.4% 11.2%;
+    --card-foreground: 215 49% 15%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 47.4% 11.2%;
+    --popover-foreground: 215 49% 15%;
 
-    --primary: 263 70% 50%;
+    --primary: 268 78% 54%;
+    --primary-dark: 274 82% 36%;
+    --primary-soft: 272 100% 96%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 186 100% 45%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 220 14% 95%;
+    --secondary-foreground: 215 49% 15%;
 
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
+    --muted: 220 16% 96%;
+    --muted-foreground: 215 16% 43%;
 
-    --accent: 263 70% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 272 78% 95%;
+    --accent-foreground: 268 78% 42%;
 
-    --destructive: 0 84.2% 60.2%;
+    --destructive: 0 72% 51%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 263 70% 50%;
+    --border: 220 16% 90%;
+    --input: 220 16% 88%;
+    --ring: 268 78% 54%;
 
-    --radius: 0.75rem;
+    --ink: 215 49% 15%;
+    --surface-muted: 220 14% 95%;
 
-    /* Custom gradient tokens */
-    --gradient-primary: linear-gradient(135deg, hsl(263, 70%, 50%), hsl(280, 70%, 60%));
-    --gradient-secondary: linear-gradient(135deg, hsl(186, 100%, 45%), hsl(200, 100%, 55%));
-    --gradient-accent: linear-gradient(135deg, hsl(263, 70%, 50%), hsl(186, 100%, 45%));
-    --gradient-hero: linear-gradient(135deg, hsl(263, 70%, 50%) 0%, hsl(280, 70%, 60%) 50%, hsl(186, 100%, 45%) 100%);
-    
-    /* Shadows */
-    --shadow-glow: 0 0 40px hsl(263 70% 50% / 0.3);
-    --shadow-card: 0 10px 30px -10px hsl(222.2 47.4% 11.2% / 0.1);
+    --radius: 0.875rem;
+
+    /* Sober gradient & surface tokens */
+    --gradient-primary: linear-gradient(135deg, hsl(268, 78%, 54%), hsl(274, 78%, 45%));
+    --gradient-secondary: linear-gradient(135deg, hsl(268, 78%, 54%), hsl(250, 70%, 56%));
+    --gradient-accent: linear-gradient(135deg, hsl(268, 78%, 50%), hsl(274, 78%, 38%));
+    --gradient-hero: linear-gradient(135deg, hsl(268, 78%, 54%) 0%, hsl(252, 70%, 56%) 100%);
+
+    /* Soft editorial shadows */
+    --shadow-glow: 0 12px 30px -10px hsl(268 78% 54% / 0.24);
+    --shadow-card: 0 12px 36px -12px hsl(215 49% 15% / 0.08);
+    --shadow-elevated: 0 24px 64px -16px hsl(215 49% 15% / 0.1);
   }
 
   .dark {
-    --background: 222.2 47.4% 5%;
-    --foreground: 210 40% 98%;
+    --background: 222 38% 8%;
+    --foreground: 210 30% 96%;
 
-    --card: 222.2 47.4% 8%;
-    --card-foreground: 210 40% 98%;
+    --card: 222 34% 11%;
+    --card-foreground: 210 30% 96%;
 
-    --popover: 222.2 47.4% 8%;
-    --popover-foreground: 210 40% 98%;
+    --popover: 222 34% 11%;
+    --popover-foreground: 210 30% 96%;
 
-    --primary: 263 70% 55%;
+    --primary: 268 78% 64%;
+    --primary-dark: 274 75% 52%;
+    --primary-soft: 268 42% 18%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 186 100% 50%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 220 26% 16%;
+    --secondary-foreground: 210 30% 94%;
 
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
+    --muted: 220 26% 15%;
+    --muted-foreground: 215 18% 68%;
 
-    --accent: 263 70% 60%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 268 42% 20%;
+    --accent-foreground: 270 90% 85%;
 
-    --destructive: 0 62.8% 50%;
+    --destructive: 0 62% 50%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 263 70% 55%;
+    --border: 220 22% 20%;
+    --input: 220 22% 20%;
+    --ring: 268 78% 64%;
 
-    /* Custom gradient tokens - darker versions */
-    --gradient-primary: linear-gradient(135deg, hsl(263, 70%, 55%), hsl(280, 70%, 65%));
-    --gradient-secondary: linear-gradient(135deg, hsl(186, 100%, 50%), hsl(200, 100%, 60%));
-    --gradient-accent: linear-gradient(135deg, hsl(263, 70%, 55%), hsl(186, 100%, 50%));
-    --gradient-hero: linear-gradient(135deg, hsl(263, 70%, 55%) 0%, hsl(280, 70%, 65%) 50%, hsl(186, 100%, 50%) 100%);
-    
-    /* Shadows */
-    --shadow-glow: 0 0 40px hsl(263 70% 55% / 0.4);
-    --shadow-card: 0 10px 30px -10px hsl(0 0% 0% / 0.5);
+    --ink: 210 30% 96%;
+    --surface-muted: 222 34% 10%;
+
+    --gradient-primary: linear-gradient(135deg, hsl(268, 78%, 62%), hsl(274, 72%, 52%));
+    --gradient-secondary: linear-gradient(135deg, hsl(268, 78%, 62%), hsl(250, 70%, 62%));
+    --gradient-accent: linear-gradient(135deg, hsl(268, 82%, 68%), hsl(252, 80%, 72%));
+    --gradient-hero: linear-gradient(135deg, hsl(268, 78%, 62%) 0%, hsl(252, 70%, 62%) 100%);
+
+    --shadow-glow: 0 14px 36px -10px hsl(268 78% 62% / 0.35);
+    --shadow-card: 0 12px 32px -12px hsl(0 0% 0% / 0.45);
+    --shadow-elevated: 0 24px 64px -16px hsl(0 0% 0% / 0.55);
   }
 }
 
@@ -96,7 +104,7 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-background text-foreground font-sans antialiased;
     font-feature-settings: "rlig" 1, "calt" 1;
   }
 
@@ -106,34 +114,74 @@ All colors MUST be HSL.
 }
 
 @layer utilities {
+  .picto-hero-bg {
+    background:
+      radial-gradient(circle at 10% 92%, rgba(255, 226, 176, 0.55) 0%, rgba(255, 226, 176, 0.25) 8%, transparent 24%),
+      radial-gradient(circle at 92% 4%, rgba(218, 77, 241, 0.16) 0%, transparent 32%),
+      radial-gradient(circle at 96% 52%, rgba(196, 245, 233, 0.52) 0%, transparent 34%),
+      hsl(var(--background));
+  }
+
+  .dark .picto-hero-bg {
+    background:
+      radial-gradient(circle at 10% 92%, rgba(245, 158, 11, 0.08) 0%, transparent 24%),
+      radial-gradient(circle at 92% 4%, rgba(168, 85, 247, 0.16) 0%, transparent 34%),
+      radial-gradient(circle at 96% 52%, rgba(45, 212, 191, 0.08) 0%, transparent 34%),
+      hsl(var(--background));
+  }
+
+  .picto-ambient-bg {
+    background:
+      radial-gradient(circle at -4% 12%, rgba(218, 77, 241, 0.12) 0%, transparent 28%),
+      radial-gradient(circle at 104% 38%, rgba(196, 245, 233, 0.42) 0%, transparent 28%),
+      hsl(var(--background));
+  }
+
+  .dark .picto-ambient-bg {
+    background:
+      radial-gradient(circle at -4% 12%, rgba(168, 85, 247, 0.12) 0%, transparent 28%),
+      radial-gradient(circle at 104% 38%, rgba(45, 212, 191, 0.06) 0%, transparent 28%),
+      hsl(var(--background));
+  }
+
+  .picto-highlight {
+    background: linear-gradient(to top, hsl(var(--primary-soft)) 42%, transparent 42%);
+    padding-inline: 0.2rem;
+    border-radius: 2px;
+  }
+
   .gradient-primary {
     background: var(--gradient-primary);
   }
-  
+
   .gradient-secondary {
     background: var(--gradient-secondary);
   }
-  
+
   .gradient-accent {
     background: var(--gradient-accent);
   }
-  
+
   .gradient-hero {
     background: var(--gradient-hero);
   }
-  
+
   .gradient-text {
     background: var(--gradient-accent);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
-  
+
   .shadow-glow {
     box-shadow: var(--shadow-glow);
   }
-  
+
   .shadow-card {
     box-shadow: var(--shadow-card);
+  }
+
+  .shadow-elevated {
+    box-shadow: var(--shadow-elevated);
   }
 }
