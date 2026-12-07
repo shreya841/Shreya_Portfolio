@@ -1,4 +1,4 @@
-import { ArrowUp, Github, Heart, Linkedin } from "lucide-react";
+import { ArrowUp, Github, Linkedin } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const FOOTER_LINKS = [
@@ -11,7 +11,6 @@ const FOOTER_LINKS = [
 ];
 
 export const Footer = () => {
-  const currentYear = new Date().getFullYear();
   const [showBackToTop, setShowBackToTop] = useState(false);
 
   useEffect(() => {
@@ -36,8 +35,8 @@ export const Footer = () => {
 
   return (
     <>
-      <footer className="bg-[#2A374A] dark:bg-[#0B1120] text-slate-200 pt-28 pb-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto space-y-8">
+      <footer className="bg-[#2A374A] dark:bg-[#0B1120] text-slate-200 pt-28 pb-14 px-4 sm:px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto">
           <div className="flex flex-col lg:flex-row items-center justify-between gap-6 lg:pr-20">
             {/* Brand */}
             <button
@@ -87,13 +86,6 @@ export const Footer = () => {
                 <Linkedin className="h-5 w-5" />
               </a>
             </div>
-          </div>
-
-          <div className="pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 sm:pr-20 text-xs sm:text-sm text-slate-400">
-            <p>© {currentYear} Shreya Dwivedi. All rights reserved.</p>
-            <p className="flex items-center gap-1.5">
-              Built with <Heart className="h-3.5 w-3.5 text-rose-400 fill-rose-400" /> and React
-            </p>
           </div>
         </div>
       </footer>
